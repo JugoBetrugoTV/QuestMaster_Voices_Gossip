@@ -3,6 +3,7 @@
 ## Notes: What NPCs say when spoken to, for QuestMaster. QuestMaster loads it when Read quests aloud is on (Settings > General > Voice).
 ## Notes-deDE: Was NPCs sagen, wenn man sie anspricht, für QuestMaster. QuestMaster lädt es, wenn Quests vorlesen an ist (Einstellungen > Allgemein > Stimmen).
 ## Version: 1.0.0
+## X-Wago-ID: XKqE0lKy
 ## Author: NEXUS.GG
 ## LoadOnDemand: 1
 ## Dependencies: QuestMaster

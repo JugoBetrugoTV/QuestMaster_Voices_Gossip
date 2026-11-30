@@ -1,0 +1,22 @@
+## Interface: 11508, 11509, 16000, 16001, 20505, 20506, 30405, 38000, 38001, 38002, 50503, 50504
+## Title: |cFFFFD700QuestMaster|r Voices: Gossip
+## Notes: What NPCs say when spoken to, for QuestMaster. QuestMaster loads it when Read quests aloud is on (Settings > General > Voice).
+## Notes-deDE: Was NPCs sagen, wenn man sie anspricht, für QuestMaster. QuestMaster lädt es, wenn Quests vorlesen an ist (Einstellungen > Allgemein > Stimmen).
+## Version: 1.0.0
+## Author: NEXUS.GG
+## LoadOnDemand: 1
+## Dependencies: QuestMaster
+## X-License: MIT. Voices from Spoken Audio, Copyright (c) 2026 Rusty Key (see LICENSE).
+## X-Source: SpokenQuestsAudioGossip 2.5.0
+
+Voices.lua
+Texts_enUS.lua
+Texts_deDE.lua
+Texts_frFR.lua
+Texts_esES.lua
+Texts_esMX.lua
+Texts_ptBR.lua
+Texts_ruRU.lua
+Texts_zhCN.lua
+Texts_zhTW.lua
+Texts_koKR.lua
